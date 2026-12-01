@@ -1,22 +1,22 @@
 {
-    "version": "0.42.1",
+    "version": "0.43.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zsltg/iq/releases/download/v0.42.1/iq_0.42.1_windows_amd64.zip",
+            "url": "https://github.com/zsltg/iq/releases/download/v0.43.0/iq_0.43.0_windows_amd64.zip",
             "bin": [
                 "iq.exe"
             ],
-            "hash": "6be5d812703d3018f9e9f1ef97be115c209687c965136eeb92576216580d412b"
+            "hash": "39ea2ee9cdd373cf10d961279bad67ce5bdb069fe095a86f50c51c401f749b42"
         },
         "arm64": {
-            "url": "https://github.com/zsltg/iq/releases/download/v0.42.1/iq_0.42.1_windows_arm64.zip",
+            "url": "https://github.com/zsltg/iq/releases/download/v0.43.0/iq_0.43.0_windows_arm64.zip",
             "bin": [
                 "iq.exe"
             ],
-            "hash": "d5b25197c26d13cc0ac0d0a24bf4b6799851ea3f29c85655652783305f49c23f"
+            "hash": "3040383cf2d4495d9c0baeacd804602a7b6881d40513bbb437681136986db580"
         }
     },
     "homepage": "https://github.com/zsltg/iq",
     "license": "MIT",
-    "description": "jq for NoSQL databases. Use iq to query, dump, copy, diff and write data across Redis, MongoDB, Cassandra, DynamoDB, Elasticsearch, OpenSearch, CouchDB, Couchbase, HBase and Neo4j instances, from a single static binary."
+    "description": "jq for NoSQL databases. Use iq to query, dump, copy, diff and write data across Redis, Valkey, MongoDB, Cassandra, DynamoDB, Elasticsearch, OpenSearch, CouchDB, Couchbase, HBase and Neo4j instances, from a single static binary."
 }
