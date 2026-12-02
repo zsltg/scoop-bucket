@@ -1,19 +1,19 @@
 {
-    "version": "0.43.0",
+    "version": "0.43.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zsltg/iq/releases/download/v0.43.0/iq_0.43.0_windows_amd64.zip",
+            "url": "https://github.com/zsltg/iq/releases/download/v0.43.1/iq_0.43.1_windows_amd64.zip",
             "bin": [
                 "iq.exe"
             ],
-            "hash": "39ea2ee9cdd373cf10d961279bad67ce5bdb069fe095a86f50c51c401f749b42"
+            "hash": "ae995f88f46207af23a82205d614896ec1a0d985fe809f9613752f968305fb49"
         },
         "arm64": {
-            "url": "https://github.com/zsltg/iq/releases/download/v0.43.0/iq_0.43.0_windows_arm64.zip",
+            "url": "https://github.com/zsltg/iq/releases/download/v0.43.1/iq_0.43.1_windows_arm64.zip",
             "bin": [
                 "iq.exe"
             ],
-            "hash": "3040383cf2d4495d9c0baeacd804602a7b6881d40513bbb437681136986db580"
+            "hash": "601b023fc09ea9a524ea91f6d7711410327cf4b1bcc2cbd27cb02e1f206cc8f3"
         }
     },
     "homepage": "https://github.com/zsltg/iq",
